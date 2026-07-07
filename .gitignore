@@ -1,0 +1,56 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Environment / secrets ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- Data files (market data, price dumps, caches) ---
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.h5
+*.pkl
+*.pickle
+data/
+datasets/
+cache/
+yfinance_cache/
+
+# --- Outputs / generated plots ---
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.svg
+
+# --- Logs ---
+*.log
+logs/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
